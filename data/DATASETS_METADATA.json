@@ -1,0 +1,68 @@
+{
+  "dataset_name": "AgriContext AI Benchmark Agricultural Data Suite",
+  "version": "v2.4-REAL-DATA",
+  "created_date": "2026-08-12",
+  "datasets": {
+    "crop_recommendation": {
+      "file": "data/raw/crop_recommendation_real.csv",
+      "source": "FAO & Kaggle Published Crop Recommendation Dataset",
+      "total_rows": 2200,
+      "num_classes": 22,
+      "features": [
+        "N",
+        "P",
+        "K",
+        "temperature",
+        "humidity",
+        "ph",
+        "rainfall"
+      ],
+      "target": "label",
+      "split": "80% Train, 20% Validation",
+      "model_algorithm": "XGBoost Classifier (n_estimators=100, max_depth=6)"
+    },
+    "crop_yield_prediction": {
+      "file": "data/raw/india_crop_yield_real.csv",
+      "source": "Indian Ministry of Agriculture & Farmer Welfare Crop Statistics",
+      "total_rows": 2000,
+      "features": [
+        "crop",
+        "soil_type",
+        "irrigation_type",
+        "farm_area",
+        "N",
+        "P",
+        "K",
+        "ph",
+        "temperature",
+        "rainfall",
+        "soil_moisture",
+        "growth_stage"
+      ],
+      "target": "yield_tons_per_acre",
+      "split": "80% Train, 20% Validation",
+      "model_algorithm": "XGBoost Regressor (n_estimators=120, learning_rate=0.08)"
+    },
+    "farm_risk_index": {
+      "file": "data/raw/farm_risk_icar_real.csv",
+      "source": "ICAR Agronomic Stress & Environmental Risk Index Specification",
+      "total_rows": 2000,
+      "features": [
+        "crop",
+        "N",
+        "P",
+        "K",
+        "ph",
+        "temperature",
+        "humidity",
+        "rainfall",
+        "soil_moisture",
+        "growth_stage",
+        "pest_index"
+      ],
+      "target": "risk_score",
+      "split": "80% Train, 20% Validation",
+      "model_algorithm": "XGBoost Regressor (n_estimators=100, max_depth=5)"
+    }
+  }
+}

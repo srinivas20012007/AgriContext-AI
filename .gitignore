@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dll
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm
+
+# Database & Uploaded Reports
+*.db
+*.sqlite3
+reports/*.pdf
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
